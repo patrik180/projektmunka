@@ -1,0 +1,40 @@
+body {
+    background: #ececf2;
+    font-family: Arial, sans-serif;
+}
+
+.felsoresz {
+    height: 420px;
+    background: url("fotok/kep.jpg") center/cover no-repeat;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+}
+
+.felsoresz::after {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(255, 255, 255, 0.6);
+}
+
+.felsoresz h1 {
+    position: relative;
+    font-size: 70px;
+    font-weight: bold;
+    color: black;
+    padding: 20px 40px;
+}
+
+.game-map img {
+    width: 100%;
+    border-radius: 10px;
+}
+
+.kep {
+    margin: 30px;
+}
